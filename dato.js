@@ -3,6 +3,7 @@ function nombre(){
 }
 console.log(nombre())
 
+
 const saludar = function(){
     console.log("hola")
 };
